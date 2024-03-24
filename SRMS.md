@@ -1,3 +1,10 @@
+# Specifikacija softverskih zahtjeva za Sustav za praćenje narudžbi u studentskom restoranu
+
+Ime i prezime | E-mail adresa (FOI) | JMBAG       | Github korisničko ime
+------------  | ------------------- | ---------   | ---------------------
+Ivan Leško    | ilesko22@foi.hr     | 0016159666  | ilesko22
+
+
 ## 1.UVOD
 
 ### 1.1.Svrha
@@ -9,17 +16,18 @@ Informacijski sustav koji će biti detaljno opisan u ovom dokumentu naziva se "S
 
 
 ### 1.3.Definicije, akronimi i skraćenice
-SCVZ - Studentski centar Varaždin 
-SRMS - Studentski Restoran Management System
-SRS - Software Requirements Specification (Specifikacija zahtjeva softvera)
-ISSP - Informacijski sustav studentskih prava
-GDPR - General Data Protection Regulation (Opća uredba o zaštiti podataka) 
-À la carte - Izraz koji označava mogućnost odabira pojedinačnih jela iz menija umjesto fiksnih obroka
+SCVZ - Studentski centar Varaždin                                                                    
+SRMS - Studentski Restoran Management System                                                         
+SRS - Software Requirements Specification (Specifikacija zahtjeva softvera)                                                  
+ISSP - Informacijski sustav studentskih prava                                                          
+GDPR - General Data Protection Regulation (Opća uredba o zaštiti podataka)                                             
+À la carte - Izraz koji označava mogućnost odabira pojedinačnih jela iz menija umjesto fiksnih obroka                            
 X-ica - Termin koji se odnosi na identifikacijsku karticu studenata, koja se obično koristi za identifikaciju i pristup različitim studentskim uslugama
 
 
 ### 1.4.Reference
-<Referencirajte sve dokumente, web stranice, standarde, druge specifikacije koji se spominju u SRS-u.>
+
+Kolegij Programsko inženjerstvo. Fakultet organizacije i informatike, 2024.  https://elf.foi.hr/course/view.php?id=662
 
 
 ### 1.5.Struktura dokumenta
@@ -97,7 +105,7 @@ Ostali relevantni aspekti uključuje **podršku za više jezika**(Multi-language
 |FZ06|Sustav će omogućiti zaposlenicima evidentiranje narudžbi i njihovo povezivanje s odgovarajućim korisnicima.|Omogućavanje zaposlenicima da pravilno evidentiraju narudžbe i prate njihov status.|Provjeriti mogu li zaposlenici uspješno unijeti i povezati narudžbe s odgovarajućim korisnicima u sustavu.|1|Dokument opisa korisničkih zahtjeva s kolegija Programsko inženjerstvo|
 |FZ07|Sustav će omogućiti zaposlenicima generiranje izvještaja o popularnosti jela, brzini pripreme, i sl.|Omogućavanje zaposlenicima uvid u statističke podatke koji mogu pomoći u poboljšanju ponude hrane i procesa pripreme.|Provjeriti mogućnost generiranja različitih vrsta izvještaja o popularnosti jela, brzini pripreme i drugim relevantnim statističkim podacima.|3|Dokument opisa korisničkih zahtjeva s kolegija Programsko inženjerstvo|
 |FZ08|Sustav će provjeriti valjanost studentskih prava prilikom prijave korisnika.|Osiguravanje samo-autorizacije korisnika s valjanim studentskim pravima za korištenje usluga studentskog restorana.|Pokušati se prijaviti s nevaljanim studentskim pravima i provjeriti je li sustav ispravno spriječio pristup.|1|Dokument opisa korisničkih zahtjeva s kolegija Programsko inženjerstvo|
-
+|FZ09|Sustav će omogućiti korisnicima dobivanje bodova za svaku ocijenjenu narudžbu.|Korisnici će biti nagrađivani bodovima za svaku ocijenjenu narudžbu kako bi se potaknula aktivna participacija i povratne informacije.|Provjera bodova korisnika u sustavu nakon ocjenjivanja narudžbe.|3|Dokument opisa korisničkih zahtjeva s kolegija Programsko inženjerstvo|
 
 ### 3.1.Dinamika realizacije zahtjeva
 
@@ -134,5 +142,26 @@ Nema dodatniih identificiranih nefunkcionalnih zahtjeva.
 
 ## 5.Skica zaslona
 
+### 5.1.Skica početnog zaslona
+![login screen](https://github.com/foivz/pi2024-zadace-ilesko22/assets/162188499/3452e5fc-40b1-4066-bf3b-d5f3ae9b2cd1)
 
+### 5.2.Skica login zaslona
+![PRIJAVA](https://github.com/foivz/pi2024-zadace-ilesko22/assets/162188499/b5e70393-3830-41ae-92b1-d8d310e71ba1)
 
+### 5.3.Skica registracijskog zaslona
+![REGISTRACIJA](https://github.com/foivz/pi2024-zadace-ilesko22/assets/162188499/c88ae639-c4b5-4987-b0d8-84c6dd494969)
+
+### 5.4.Skica izbornika
+![IZBORNIK REAL](https://github.com/foivz/pi2024-zadace-ilesko22/assets/162188499/b229b3a7-f3c7-4881-8551-24912fd09445)
+
+### 5.5.Skica jelovnika
+![JELOVNIK](https://github.com/foivz/pi2024-zadace-ilesko22/assets/162188499/45900351-bbd9-48f2-b9b1-9f5bd38fda5d)
+
+### 5.6.Skica stanja sredstava
+![STANJE SREDSTAVA](https://github.com/foivz/pi2024-zadace-ilesko22/assets/162188499/c4dc7eb5-e444-4dda-813a-6064612b3108)
+
+### 5.7.Skica broja bodova
+![BODOVI](https://github.com/foivz/pi2024-zadace-ilesko22/assets/162188499/4a42b056-e3a4-41a2-9a72-5a2e185f03cc)
+
+### 5.8.Skica ocijena jela
+![OCIJENA JELA](https://github.com/foivz/pi2024-zadace-ilesko22/assets/162188499/58cb2459-411f-4876-8714-da94df64dc3b)
