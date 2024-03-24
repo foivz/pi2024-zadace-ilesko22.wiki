@@ -165,3 +165,6 @@ Nema dodatniih identificiranih nefunkcionalnih zahtjeva.
 
 ### 5.8.Skica ocijena jela
 ![OCIJENA JELA](https://github.com/foivz/pi2024-zadace-ilesko22/assets/162188499/58cb2459-411f-4876-8714-da94df64dc3b)
+
+### 5.9.Skica izvještaja
+![IZVJEŠTAJ](https://github.com/foivz/pi2024-zadace-ilesko22/assets/162188499/a6f969c9-74b7-4c20-9019-819e79174ae0)
