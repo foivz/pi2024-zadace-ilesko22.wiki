@@ -109,7 +109,6 @@ Ostali relevantni aspekti uključuje **podršku za više jezika**(Multi-language
 
 ### 3.1.Dinamika realizacije zahtjeva
 
-Svi zahtjevi bit će odmah realizirani u inicijalnoj verziji softvera.
 
 
 
@@ -136,7 +135,7 @@ Softver mora zadovoljavati visoke standarde sigurnosti podataka, uključujući e
 
 
 ### 4.6.Ostalo
-Nema dodatniih identificiranih nefunkcionalnih zahtjeva.
+
 
 
 
